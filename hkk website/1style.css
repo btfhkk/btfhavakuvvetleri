@@ -1,0 +1,35 @@
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.banner {
+  position: relative;
+  height: 100vh;
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(6.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  padding-top: 10px 0;
+}
+
+.navbar h1, .navbar p {
+  color: white;
+  margin: 0;
+}
+
+.navbar ul li{
+   height: 0;
+    margin: center;
+    width: 0;
+    cursor: pointer;
+    padding: 0%;
+}
+
